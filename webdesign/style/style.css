@@ -1,0 +1,19 @@
+  body{
+            direction: rtl;
+            background-color: black;
+            color: aqua;
+        }
+        #slider{
+            width: 100%;
+        }
+        #flower{
+            width: 75%;
+        }
+        .lighttheme{
+            background-color: darkslategrey;
+        }
+        .productpic{
+            border: 2px solid white;
+
+        }
+      
